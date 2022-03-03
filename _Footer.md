@@ -1,0 +1,1 @@
+Os dados foram processados em linguagem Python no Jupyter Notebook e posteriormente importados para o Microsoft Power Bi para elaboração do Dashboard## 
